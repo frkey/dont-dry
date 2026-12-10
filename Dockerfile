@@ -1,5 +1,5 @@
 # Pinned by digest; Dependabot proposes updates
-FROM python:3.13-slim@sha256:4873c73fa393882cf10f9d1054c928e95201c1559ca2107c1589786ece10f49f
+FROM python:3.13-slim@sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7
 
 # DejaVu draws the page's text; without it Pillow falls back to a tiny bitmap font
 RUN apt-get update \
